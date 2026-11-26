@@ -113,6 +113,342 @@ details p{color:var(--muted);margin-top:10px}
 footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.88rem}
 
 @media (max-width:860px){
+  .hero .wrap,.biz,.offer{grid-template-columns:1fr}
+  .grid3,.formats .grid3,.steps{grid-template-columns:1fr}
+  .courses{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.promo{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:10px 16px;border-radius:12px;background:var(--gold);color:#17120a;font-size:.95rem;text-align:center}
+.promo p{margin:0}
+.code{font:inherit;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:8px;border:2px dashed currentColor;background:transparent;color:inherit;cursor:pointer}
+.offer{background:var(--deep);color:var(--on-deep);border-radius:22px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.offer .eyebrow{color:var(--gold)}
+.offer h2 em{font-style:normal;color:var(--gold)}
+.offer .lead{color:var(--on-deep);opacity:.88;margin-top:16px}
+.coupon{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.coupon .code{font-size:1.3rem;padding:8px 18px;color:var(--gold)}
+.offer .btn{background:var(--gold);border-color:var(--gold);color:#17120a}
+.offer .btn:hover{background:#d19234;border-color:#d19234}
+.bonus{border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:24px;display:grid;gap:10px;min-width:0}
+.bonus small{text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:600}
+.bonus b{font-family:var(--font-display);font-size:1.4rem;line-height:1.25}
+.clock{display:flex;gap:10px;margin-top:6px}
+.clock div{flex:1;text-align:center;border-radius:10px;background:rgba(255,255,255,.08);padding:8px 4px}
+.clock strong{display:block;font-size:1.4rem;font-variant-numeric:tabular-nums}
+.clock span{font-size:.72rem;opacity:.75;text-transform:uppercase}
+.cookie{position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;max-width:760px;margin:0 auto;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;box-shadow:0 8px 30px rgba(0,0,0,.18);font-size:.9rem}
+.cookie p{flex:1 1 280px}
+.cookie .btn{padding:8px 16px;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="promo"><div class="promo"><p><b>50% OFF em todo o site</b> com o cupom</p><button class="code" type="button" aria-label="Copiar cupom INOVA50">INOVA50</button><p>até 10/01/2027 · Quem adquirir ganha o curso Mapa Estratégico da Vida</p></div></div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#topo">Você<span>.</span> Inova</a>
+    <a class="btn" href="https://plataforma.voceinova.com/auth">Começar grátis</a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Plataforma de desenvolvimento humano</p>
+      <h1>Inovação com propósito. Desenvolvimento humano com alma.</h1>
+      <p class="lead">Trilhas, cursos, encontros e mentorias para cuidar das suas emoções, destravar sua carreira e fazer seu negócio acontecer. Tudo em um só lugar, no seu ritmo.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://plataforma.voceinova.com/auth">Criar minha conta grátis</a>
+        <a class="btn ghost" href="https://plataforma.voceinova.com/qual-plano">Descobrir minha trilha</a>
+      </div>
+      <p class="micro">Comece pelo Plano Gratuito Explorador. Sem compromisso.</p>
+    </div>
+    <div class="panel">
+      <h3>Qual é seu caminho agora?</h3>
+      <p class="q">Escolha por onde começar.</p>
+      <a class="opt" href="https://plataforma.voceinova.com/catalogo"><span><b>Minha vida pessoal</b><small>Emoções, relacionamentos e propósito</small></span></a>
+      <a class="opt" href="https://plataforma.voceinova.com/catalogo"><span><b>Minha carreira e meus negócios</b><small>Liderar, empreender e crescer com clareza</small></span></a>
+      <a class="opt" href="https://plataforma.voceinova.com/empresas"><span><b>Minha empresa ou equipe</b><small>Desenvolvimento de pessoas e times</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="jornadas">
+  <div class="wrap">
+    <p class="eyebrow">Para quem é</p>
+    <h2>Três jornadas, um mesmo propósito: você evoluir com intenção.</h2>
+    <div class="grid3">
+      <article class="card">
+        <span class="tag">Pessoal</span>
+        <h3>Para minha vida pessoal</h3>
+        <p>Cuide das emoções, dos relacionamentos e do propósito com conteúdos práticos que cabem na sua rotina.</p>
+        <a class="go" href="https://plataforma.voceinova.com/catalogo">Ver conteúdos →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Carreira e negócios</span>
+        <h3>Para minha carreira e meus negócios</h3>
+        <p>Aprenda a liderar, transformar ideias em negócio real e crescer com estratégia e clareza.</p>
+        <a class="go" href="https://plataforma.voceinova.com/catalogo">Ver trilhas →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Empresas</span>
+        <h3>Para minha empresa ou equipe</h3>
+        <p>Desenvolva pessoas e times com planos corporativos, acompanhamento de progresso e convites para colaboradores.</p>
+        <a class="go" href="https://plataforma.voceinova.com/empresas">Conhecer planos →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="formats">
+  <div class="wrap">
+    <p class="eyebrow">O que você encontra</p>
+    <h2>Aprender, praticar e ser acompanhada em um só lugar.</h2>
+    <div class="grid3">
+      <article class="card"><h3>Trilhas e cursos</h3><p>Caminhos estruturados que levam você de um ponto ao outro, com progresso salvo e conteúdo em vídeo.</p></article>
+      <article class="card"><h3>Eventos e workshops</h3><p>Encontros de autoconhecimento e presença, inovação e estratégia, troca e rede, e plano de ação.</p></article>
+      <article class="card"><h3>Mentorias coletivas</h3><p>Aprenda junto com outras pessoas, com encontros ao vivo e a força de uma comunidade.</p></article>
+      <article class="card"><h3>Terapia e serviços</h3><p>Agende atendimentos direto pela plataforma, escolhendo o horário disponível.</p></article>
+      <article class="card"><h3>Gabizen, sua guia com IA</h3><p>Converse com a Gabizen, faça um diagnóstico grátis e receba orientação sobre por onde começar.</p></article>
+      <article class="card"><h3>Certificados verificáveis</h3><p>Conclua e receba um certificado com código que qualquer pessoa pode validar online.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="como-comecar">
+  <div class="wrap">
+    <p class="eyebrow">Como começar</p>
+    <h2>Em poucos minutos você já sabe qual é o seu próximo passo.</h2>
+    <ol class="steps">
+      <li><h3>Responda 3 perguntas</h3><p>Conte qual é seu objetivo agora. É rápido e gratuito.</p></li>
+      <li><h3>Receba uma indicação</h3><p>Você recebe a trilha ideal para o seu momento e como começar por ela.</p></li>
+      <li><h3>Comece no Plano Explorador</h3><p>Entre sem custo, conheça a plataforma e avance quando quiser para um plano completo.</p></li>
+    </ol>
+    <div class="cta-row"><a class="btn" href="https://plataforma.voceinova.com/qual-plano">Fazer o diagnóstico grátis</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Para começar hoje</p>
+    <h2>Conteúdos que você já pode explorar.</h2>
+    <div class="courses">
+      <a class="course" href="https://plataforma.voceinova.com/catalogo"><span><b>Mapa Estratégico da Vida</b><small>Desenvolvimento humano na prática</small></span></a>
+      <a class="course" href="https://plataforma.voceinova.com/catalogo"><span><b>A Leveza de se Comunicar Bem</b><small>Comunicação Não Violenta para a vida e para o trabalho</small></span></a>
+      <a class="course" href="https://plataforma.voceinova.com/catalogo"><span><b>Inovação na Prática</b><small>Como transformar suas ideias em negócio real</small></span></a>
+      <a class="course" href="https://plataforma.voceinova.com/catalogo"><span><b>Comece Seu Negócio do Zero</b><small>Empreendedorismo na prática</small></span></a>
+    </div>
+    <div class="cta-row"><a class="btn ghost" href="https://plataforma.voceinova.com/catalogo">Ver o catálogo completo</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="biz">
+      <div>
+        <p class="eyebrow">Para empresas e equipes</p>
+        <h2>Desenvolva pessoas com método e acompanhe o resultado.</h2>
+        <p class="lead" style="margin-top:16px">Planos corporativos com trilhas para o seu time, convite de colaboradores e visão do progresso da equipe.</p>
+        <div class="cta-row"><a class="btn" href="https://plataforma.voceinova.com/empresas">Falar sobre planos corporativos</a></div>
+      </div>
+      <ul>
+        <li>Convite e gestão de colaboradores</li>
+        <li>Trilhas e cursos definidos para a sua equipe</li>
+        <li>Acompanhamento do progresso do time</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Dúvidas frequentes</p>
+    <h2 style="text-align:center">Antes de começar</h2>
+    <div class="faq">
+      <details><summary>Como uso o cupom INOVA50?</summary><p>Digite INOVA50 no campo de cupom na hora da compra. São 50% de desconto em todo o site até 10/01/2027, e quem adquirir ganha o curso Mapa Estratégico da Vida.</p></details>
+      <details><summary>Preciso pagar para começar?</summary><p>Não. Você pode começar pelo Plano Gratuito Explorador e decidir depois se quer avançar para um plano completo.</p></details>
+      <details><summary>Não sei por onde começar. E agora?</summary><p>Faça o diagnóstico gratuito com a Gabizen ou responda as 3 perguntas rápidas. Você recebe uma indicação de trilha para o seu momento.</p></details>
+      <details><summary>Como posso pagar?</summary><p>A plataforma aceita PIX e cartão. Os valores e condições de cada plano aparecem na página de planos, antes de você confirmar qualquer compra.</p></details>
+      <details><summary>Recebo certificado?</summary><p>Sim. Ao concluir, você emite um certificado com um código que pode ser validado online por qualquer pessoa.</p></details>
+      <details><summary>Posso usar no celular?</summary><p>Sim. A plataforma abre no navegador do celular e você continua de onde parou.</p></details>
+      <details><summary>Como meus dados são tratados?</summary><p>Cookies de medição só são ativados com a sua autorização, e você escolhe se quer receber novidades por e-mail e WhatsApp. Você pode cancelar quando quiser.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <p class="eyebrow">Oferta por tempo limitado</p>
+        <h2><em>50% de desconto</em> em todo o site</h2>
+        <p class="lead">Use o cupom INOVA50 até 10/01/2027. E quem adquirir ganha de presente o curso Mapa Estratégico da Vida: Desenvolvimento Humano na Prática.</p>
+        <div class="coupon"><button class="code" type="button" aria-label="Copiar cupom INOVA50">INOVA50</button><a class="btn" href="https://plataforma.voceinova.com/catalogo">Aproveitar agora</a></div>
+      </div>
+      <div class="bonus">
+        <small>Bônus grátis</small>
+        <b>Mapa Estratégico da Vida</b>
+        <span>Desenvolvimento humano na prática, de presente para quem adquirir.</span>
+        <div class="clock" aria-label="Tempo restante da oferta"><div><strong id="cd-d">--</strong><span>dias</span></div><div><strong id="cd-h">--</strong><span>horas</span></div><div><strong id="cd-m">--</strong><span>min</span></div><div><strong id="cd-s">--</strong><span>seg</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>O próximo passo da sua evolução começa aqui.</h2>
+    <p>Crie sua conta gratuita, descubra sua trilha e comece hoje, no seu ritmo. Com o cupom INOVA50 você tem 50% de desconto até 10/01/2027.</p>
+    <a class="btn" href="https://plataforma.voceinova.com/auth">Criar minha conta grátis</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Você. Inova · plataforma.voceinova.com</p>
+</footer>
+<div class="cookie" id="cookie" hidden><p>Usamos cookies de medição (Meta Pixel e Google Analytics) para entender o uso da página e melhorar nossos anúncios, conforme a LGPD. Eles só são ativados com a sua autorização.</p><div><button class="btn ghost" type="button" id="ck-no">Recusar</button> <button class="btn" type="button" id="ck-yes">Aceitar</button></div></div>
+<script>
+(function(){var end=new Date('2027-01-10T23:59:59-03:00').getTime();
+function pad(n){return String(n).padStart(2,'0')}
+function set(id,v){var e=document.getElementById(id);if(e)e.textContent=v}
+function tick(){var d=end-Date.now();if(d<=0){['promo','oferta'].forEach(function(i){var e=document.getElementById(i);if(e)e.hidden=true});return false}
+var s=Math.floor(d/1000);set('cd-d',Math.floor(s/86400));set('cd-h',pad(Math.floor(s%86400/3600)));set('cd-m',pad(Math.floor(s%3600/60)));set('cd-s',pad(s%60));return true}
+if(tick())setInterval(tick,1000);
+document.querySelectorAll('.code').forEach(function(b){b.addEventListener('click',function(){var o=b.textContent;try{navigator.clipboard.writeText('INOVA50').then(function(){b.textContent='Copiado!';setTimeout(function(){b.textContent=o},1500)},function(){})}catch(e){}})})})();
+</script>
+<script>
+/* Preencha os IDs abaixo. Com os campos vazios, nada é carregado. */
+var CFG={GA_ID:'',PIXEL_ID:''};
+(function(){var K='vi_consent';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}
+function load(){if(window.__tr)return;window.__tr=1;
+if(CFG.GA_ID){var a=document.createElement('script');a.async=1;a.src='https://www.googletagmanager.com/gtag/js?id='+CFG.GA_ID;document.head.appendChild(a);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CFG.GA_ID)}
+if(CFG.PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CFG.PIXEL_ID);fbq('track','PageView')}
+document.addEventListener('click',function(ev){var l=ev.target.closest&&ev.target.closest('a.btn,a.opt,a.course,a.go');if(!l)return;if(window.gtag)gtag('event','cta_click',{link_url:l.href});if(window.fbq)fbq('trackCustom','CtaClick',{url:l.href})})}
+var c=g(),b=document.getElementById('cookie');
+if(c==='yes')load();else if(!c&&(CFG.GA_ID||CFG.PIXEL_ID))b.hidden=false;
+document.getElementById('ck-yes').onclick=function(){s('yes');b.hidden=true;load()};
+document.getElementById('ck-no').onclick=function(){s('no');b.hidden=true}})();
+</script>
+</body>
+</html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Você. Inova | Plataforma de desenvolvimento humano</title>
+<meta name="description" content="Trilhas, cursos, eventos e mentorias para cuidar das emoções, destravar a carreira e fazer seu negócio acontecer. Comece grátis na plataforma Você. Inova.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Você. Inova | Plataforma de desenvolvimento humano">
+<meta property="og:description" content="Comece grátis: trilhas, cursos, eventos, mentorias e diagnóstico com a Gabizen.">
+<meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/2KbR3VADocQsTZaQi38i7oquDAw2/social-images/social-1764041639539-voceinova2.jpeg">
+<meta name="theme-color" content="#47704f">
+<link rel="icon" href="https://storage.googleapis.com/gpt-engineer-file-uploads/2KbR3VADocQsTZaQi38i7oquDAw2/uploads/1764041629141-voceinova2.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: hero de tese -> 3 jornadas -> formatos -> como começar -> cursos -> empresas -> FAQ -> CTA final */
+:root{
+  --bg:#f4f7f3; --surface:#ffffff; --fg:#17231b; --muted:#56655b; --line:#dbe5dc;
+  --brand:#47704f; --brand-strong:#2f5237; --on-brand:#ffffff; --deep:#1c3324; --on-deep:#eef4ee;
+  --gold:#b9791f; --soft:#e6efe6;
+  --font-display:"Playfair Display",Georgia,serif; --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1712; --surface:#17211a; --fg:#e8f0e9; --muted:#9db0a1; --line:#27372c;
+  --brand:#7fb58b; --brand-strong:#a3d1ad; --on-brand:#0f1712; --deep:#0a110c; --on-deep:#e8f0e9; --gold:#e0a850; --soft:#1b2a20; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1712; --surface:#17211a; --fg:#e8f0e9; --muted:#9db0a1; --line:#27372c;
+  --brand:#7fb58b; --brand-strong:#a3d1ad; --on-brand:#0f1712; --deep:#0a110c; --on-deep:#e8f0e9; --gold:#e0a850; --soft:#1b2a20; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6.4vw,4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.5rem)}
+h3{font-size:1.25rem}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto}
+section{padding-block:clamp(48px,8vw,96px)}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:600;margin-bottom:14px}
+.lead{color:var(--muted);font-size:1.15rem;max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:10px;font-weight:600;text-decoration:none;
+  background:var(--brand);color:var(--on-brand);border:2px solid var(--brand);transition:transform .15s,background .15s}
+.btn:hover{background:var(--brand-strong);border-color:var(--brand-strong);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{background:var(--soft);border-color:var(--brand)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{font-family:var(--font-display);font-weight:700;font-size:1.4rem;text-decoration:none}
+.logo span{color:var(--brand)}
+.top .btn{padding:10px 18px;font-size:.95rem}
+
+.hero{padding-top:clamp(40px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero .lead{margin-top:22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.micro{margin-top:16px;font-size:.9rem;color:var(--muted)}
+.panel{background:var(--deep);color:var(--on-deep);border-radius:18px;padding:28px;display:grid;gap:18px;min-width:0}
+.panel h3{font-size:1.1rem;font-family:var(--font-body);font-weight:600}
+.panel .q{font-family:var(--font-display);font-size:1.5rem;line-height:1.25}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:12px;text-decoration:none;font-size:.98rem}
+.opt:hover{background:rgba(255,255,255,.08)}
+.opt b{display:block}
+.opt small{opacity:.78}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card p{color:var(--muted);font-size:.98rem}
+.card .go{margin-top:auto;padding-top:6px;color:var(--brand);font-weight:600;text-decoration:none}
+.tag{align-self:flex-start;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--brand-strong)}
+
+.formats{background:var(--soft)}
+.formats .grid3{grid-template-columns:repeat(3,1fr)}
+.formats .card{background:var(--surface)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--brand);padding-top:16px;min-width:0}
+.steps li::before{content:"Passo " counter(s);display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.98rem;margin-top:6px}
+
+.courses{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+.course{display:flex;gap:14px;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;text-decoration:none;min-width:0}
+.course:hover{border-color:var(--brand)}
+.course b{font-family:var(--font-display);font-size:1.05rem;line-height:1.3}
+.course small{color:var(--muted);display:block;margin-top:4px}
+
+.biz{background:var(--deep);color:var(--on-deep);border-radius:22px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.biz .eyebrow{color:var(--gold)}
+.biz .lead{color:var(--on-deep);opacity:.85}
+.biz ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.biz li{padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:12px;font-size:.98rem}
+.biz .btn{background:var(--gold);border-color:var(--gold);color:#17120a}
+.biz .btn:hover{background:#d19234;border-color:#d19234}
+
+.faq{max-width:760px;margin:32px auto 0}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+
+.final{text-align:center}
+.final .wrap{background:var(--brand);color:var(--on-brand);border-radius:22px;padding:clamp(36px,6vw,72px) 20px}
+.final h2{max-width:20ch;margin:0 auto}
+.final p{max-width:52ch;margin:16px auto 0;opacity:.92}
+.final .btn{background:var(--on-brand);color:var(--brand-strong);border-color:var(--on-brand);margin-top:28px}
+.final .btn:hover{background:var(--soft);border-color:var(--soft)}
+footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.88rem}
+
+@media (max-width:860px){
   .hero .wrap,.biz{grid-template-columns:1fr}
   .grid3,.formats .grid3,.steps{grid-template-columns:1fr}
   .courses{grid-template-columns:1fr}
