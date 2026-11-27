@@ -321,14 +321,15 @@ document.querySelectorAll('.code').forEach(function(b){b.addEventListener('click
 </script>
 <script>
 /* Preencha os IDs abaixo. Com os campos vazios, nada é carregado. */
-var CFG={GA_ID:'',PIXEL_ID:'962467539137239'};
+var CFG={GA_ID:'',PIXEL_ID:'962467539137239',HS_PORTAL:'51479864'};
 (function(){var K='vi_consent';function g(){try{return localStorage.getItem(K)}catch(e){return null}}function s(v){try{localStorage.setItem(K,v)}catch(e){}}
 function load(){if(window.__tr)return;window.__tr=1;
 if(CFG.GA_ID){var a=document.createElement('script');a.async=1;a.src='https://www.googletagmanager.com/gtag/js?id='+CFG.GA_ID;document.head.appendChild(a);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CFG.GA_ID)}
 if(CFG.PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CFG.PIXEL_ID);fbq('track','PageView')}
+if(CFG.HS_PORTAL){var h=document.createElement('script');h.async=1;h.defer=1;h.src='https://js.hs-scripts.com/'+CFG.HS_PORTAL+'.js';document.head.appendChild(h)}
 document.addEventListener('click',function(ev){var l=ev.target.closest&&ev.target.closest('a.btn,a.opt,a.course,a.go');if(!l)return;if(window.gtag)gtag('event','cta_click',{link_url:l.href});if(window.fbq)fbq('trackCustom','CtaClick',{url:l.href})})}
 var c=g(),b=document.getElementById('cookie');
-if(c==='yes')load();else if(!c&&(CFG.GA_ID||CFG.PIXEL_ID))b.hidden=false;
+if(c==='yes')load();else if(!c&&(CFG.GA_ID||CFG.PIXEL_ID||CFG.HS_PORTAL))b.hidden=false;
 document.getElementById('ck-yes').onclick=function(){s('yes');b.hidden=true;load()};
 document.getElementById('ck-no').onclick=function(){s('no');b.hidden=true}})();
 </script>
