@@ -306,7 +306,7 @@ footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.8
       <input type="text" name="firstname" placeholder="Seu nome" autocomplete="given-name" required>
       <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
       <input type="tel" name="phone" placeholder="WhatsApp com DDD" autocomplete="tel">
-      <label class="ck"><input type="checkbox" name="consent" required><span>Concordo em permitir que a Você Inova armazene e processe meus dados pessoais para entrar em contato comigo. Veja a <a href="https://plataforma.voceinova.com/pagina/politica-de-privacidade">Política de Privacidade</a>.</span></label>
+      <label class="ck"><input type="checkbox" name="consent" required><span>Concordo em permitir que a Você Inova armazene e processe meus dados pessoais para entrar em contato comigo, e aceito os cookies de medição. Veja a <a href="https://plataforma.voceinova.com/pagina/politica-de-privacidade">Política de Privacidade</a>.</span></label>
       <button class="btn" type="submit">Quero minha indicação gratuita</button>
       <div class="msg" id="lead-msg" role="status"></div>
     </form>
@@ -347,6 +347,7 @@ if(CFG.HS_PORTAL){var h=document.createElement('script');h.async=1;h.defer=1;h.s
 document.addEventListener('click',function(ev){var l=ev.target.closest&&ev.target.closest('a.btn,a.opt,a.course,a.go');if(!l)return;if(window.gtag)gtag('event','cta_click',{link_url:l.href});if(window.fbq)fbq('trackCustom','CtaClick',{url:l.href})})}
 var c=g(),b=document.getElementById('cookie');
 if(c==='yes')load();else if(!c&&(CFG.GA_ID||CFG.PIXEL_ID||CFG.HS_PORTAL))b.hidden=false;
+window.__viLoad=function(){s('yes');b.hidden=true;load()};
 document.getElementById('ck-yes').onclick=function(){s('yes');b.hidden=true;load()};
 document.getElementById('ck-no').onclick=function(){s('no');b.hidden=true}})();
 </script>
@@ -357,14 +358,8 @@ var n=f.firstname.value.trim(),em=f.email.value.trim(),ph=f.phone.value.trim();
 if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='Informe seu nome e um e-mail válido.';return}
 if(!f.consent.checked){m.textContent='Marque a autorização para continuar.';return}
 var btn=f.querySelector('button');btn.disabled=true;m.textContent='Enviando…';
-var fields=[{name:'firstname',value:n},{name:'email',value:em}];if(ph)fields.push({name:'phone',value:ph});
-var ck=(document.cookie.match(/hubspotutk=([^;]+)/)||[])[1];
-var body={fields:fields,context:{pageUri:location.href,pageName:document.title},legalConsentOptions:{consent:{consentToProcess:true,text:'Concordo em permitir que a Você Inova armazene e processe meus dados pessoais.'}}};
-if(ck)body.context.hutk=ck;
-fetch('https://api.hsforms.com/submissions/v3/integration/submit/51479864/caa581e0-4851-4c47-bb5c-d49269bfd912',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
-.then(function(r){if(!r.ok)throw 0;m.textContent='Recebemos seu contato! Em breve enviaremos sua indicação.';f.reset();if(window.gtag)gtag('event','generate_lead');if(window.fbq)fbq('track','Lead')})
-.catch(function(){m.textContent='Não foi possível enviar agora. Fale com a gente pelo WhatsApp (79) 99838-8176.'})
-.finally(function(){btn.disabled=false})})})();
+try{if(window.__viLoad)window.__viLoad();window._hsq=window._hsq||[];var idt={email:em,firstname:n};if(ph)idt.phone=ph;_hsq.push(['identify',idt]);_hsq.push(['trackPageView']);m.textContent='Recebemos seu contato! Em breve enviaremos sua indicação.';f.reset();if(window.gtag)gtag('event','generate_lead');if(window.fbq)fbq('track','Lead')}catch(x){m.textContent='Não foi possível enviar agora. Fale com a gente pelo WhatsApp (79) 99838-8176.'}
+btn.disabled=false})})();
 </script>
 </body>
 </html>
