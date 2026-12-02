@@ -110,7 +110,7 @@ details p{color:var(--muted);margin-top:10px}
 .final p{max-width:52ch;margin:16px auto 0;opacity:.92}
 .final .btn{background:var(--on-brand);color:var(--brand-strong);border-color:var(--on-brand);margin-top:28px}
 .final .btn:hover{background:var(--soft);border-color:var(--soft)}
-.lead{padding:56px 0}.lead .wrap{max-width:680px;text-align:center}.lead h2{margin:0 0 10px}.lead form{display:grid;gap:12px;margin-top:20px;text-align:left}.lead input[type=text],.lead input[type=email],.lead input[type=tel]{padding:13px 14px;border:1px solid #cfd8d0;border-radius:10px;font:inherit;background:#fff;color:#1c3324}.lead label.ck{display:flex;gap:8px;align-items:flex-start;font-size:.85rem}.lead label.ck input{margin-top:3px}.lead .msg{min-height:1.4em;font-weight:600}.lead small{display:block;margin-top:14px;opacity:.75}
+.lead{padding:56px 0}.lead .wrap{max-width:680px;text-align:center}.lead h2{margin:0 0 10px}.lead form{display:grid;gap:12px;margin-top:20px;text-align:left}.lead input[type=text],.lead input[type=email],.lead input[type=tel]{padding:13px 14px;border:1px solid #cfd8d0;border-radius:10px;font:inherit;background:#fff;color:#1c3324}.lead label.ck{display:flex;gap:8px;align-items:flex-start;font-size:.85rem}.lead label.ck input{margin-top:3px}.lead .msg{min-height:1.4em;font-weight:600}.wa{position:fixed;right:16px;bottom:16px;z-index:40;background:#25d366;color:#08331a;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:.95rem}.wa:hover{filter:brightness(.95)}.lead small{display:block;margin-top:14px;opacity:.75}
 footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.88rem}
 
 @media (max-width:860px){
@@ -310,7 +310,7 @@ footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.8
       <button class="btn" type="submit">Quero minha indicação gratuita</button>
       <div class="msg" id="lead-msg" role="status"></div>
     </form>
-    <small>Prefere falar agora? WhatsApp (79) 99838-8176.</small>
+    <small>Prefere falar agora? <a href="https://wa.me/5579998388176?text=Ol%C3%A1!%20Vim%20pelo%20site%20(p%C3%A1gina%20de%20vendas%20comece.voceinova.com)%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" onclick="window.gtag&&gtag('event','whatsapp_click');window.fbq&&fbq('track','Contact')">Chame no WhatsApp (79) 99838-8176</a>.</small>
   </div>
 </section>
 
@@ -361,5 +361,6 @@ var btn=f.querySelector('button');btn.disabled=true;m.textContent='Enviando…';
 try{if(window.__viLoad)window.__viLoad();window._hsq=window._hsq||[];var idt={email:em,firstname:n};if(ph)idt.phone=ph;_hsq.push(['identify',idt]);_hsq.push(['trackPageView']);m.textContent='Recebemos seu contato! Em breve enviaremos sua indicação.';f.reset();if(window.gtag)gtag('event','generate_lead');if(window.fbq)fbq('track','Lead')}catch(x){m.textContent='Não foi possível enviar agora. Fale com a gente pelo WhatsApp (79) 99838-8176.'}
 btn.disabled=false})})();
 </script>
+<a class="wa" href="https://wa.me/5579998388176?text=Ol%C3%A1!%20Vim%20pelo%20site%20(p%C3%A1gina%20de%20vendas%20comece.voceinova.com)%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click');window.fbq&&fbq('track','Contact')">Fale comigo no WhatsApp</a>
 </body>
 </html>
