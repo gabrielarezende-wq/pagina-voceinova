@@ -142,6 +142,14 @@ footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.8
 .cookie{position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;max-width:760px;margin:0 auto;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;box-shadow:0 8px 30px rgba(0,0,0,.18);font-size:.9rem}
 .cookie p{flex:1 1 280px}
 .cookie .btn{padding:8px 16px;font-size:.9rem}
+
+.dep{max-width:360px;margin:28px auto 0}
+.dep-frame{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--deep);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.dep-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dep-play{position:absolute;inset:0;width:100%;height:100%;border:0;cursor:pointer;background:linear-gradient(160deg,var(--deep),var(--brand-strong));color:var(--on-deep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:600 1rem var(--font-body)}
+.dep-play span.i{width:72px;height:72px;border-radius:50%;background:var(--on-brand);color:var(--brand-strong);display:flex;align-items:center;justify-content:center;font-size:1.8rem;padding-left:6px}
+.dep-cap{text-align:center;margin-top:14px;color:var(--muted);font-size:.95rem}
+.dep-cap strong{color:var(--fg)}
 </style>
 </head>
 <body>
@@ -264,6 +272,19 @@ footer{padding-block:32px 48px;text-align:center;color:var(--muted);font-size:.8
   </div>
 </section>
 
+<section id="depoimento">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Depoimento</p>
+    <h2 style="text-align:center">Quem já viveu a jornada</h2>
+    <div class="dep">
+      <div class="dep-frame" id="depFrame">
+        <button type="button" class="dep-play" id="depPlay" aria-label="Reproduzir o depoimento de Adriana Rezende"><span class="i">&#9654;</span><span>Assistir ao depoimento</span></button>
+      </div>
+      <p class="dep-cap"><strong>Adriana Rezende</strong>, empreendedora</p>
+    </div>
+  </div>
+</section>
+
 <section id="duvidas">
   <div class="wrap">
     <p class="eyebrow" style="text-align:center">Dúvidas frequentes</p>
@@ -363,5 +384,9 @@ try{if(window.__viLoad)window.__viLoad();window._hsq=window._hsq||[];var idt={em
 btn.disabled=false})})();
 </script>
 <a class="wa" href="https://wa.me/5579998388176?text=Ol%C3%A1!%20Vim%20pelo%20site%20(p%C3%A1gina%20de%20vendas%20comece.voceinova.com)%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click');window.fbq&&fbq('track','Contact')">Fale comigo no WhatsApp</a>
+
+<script>
+(function(){var b=document.getElementById("depPlay");if(!b)return;b.addEventListener("click",function(){var f=document.getElementById("depFrame");var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/iQAx9RCg4FA?autoplay=1&rel=0";i.title="Depoimento de Adriana Rezende";i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;i.loading="lazy";f.innerHTML="";f.appendChild(i);});})();
+</script>
 </body>
 </html>
