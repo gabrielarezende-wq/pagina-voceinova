@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workshop Mapa da Vida gratuito | Você Inova</title>
+<meta name="description" content="Workshop Mapa da Vida: acesso gratuito para organizar o seu momento e escolher o próximo passo.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f7f3;color:#17231b;line-height:1.6}
+main{max-width:520px;margin:0 auto;padding:28px 20px 120px}
+.marca{font:700 1.2rem Georgia,serif;margin-bottom:22px}
+h1{font:700 2rem/1.15 Georgia,serif;margin-bottom:12px}
+p{color:#3f5046}ul{margin:16px 0 22px 20px}
+form{background:#fff;border:1px solid #dbe5dc;border-radius:16px;padding:20px;display:grid;gap:12px}
+input[type=text],input[type=email],input[type=tel]{width:100%;padding:14px;border:1px solid #c5d3c8;border-radius:10px;font-size:1rem}
+label{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:#3f5046}label input{margin-top:4px}
+a{color:#2f5237}
+button{background:#47704f;color:#fff;border:0;border-radius:10px;padding:15px;font-size:1.05rem;font-weight:600;cursor:pointer}
+button:disabled{opacity:.6}
+.msg{min-height:1.4em;font-weight:600;color:#2f5237}
+.hp{position:absolute;left:-9999px}
+.zap{display:block;text-align:center;margin-top:18px}
+#ck{position:fixed;left:10px;right:10px;bottom:10px;max-width:520px;margin:0 auto;background:#fff;border:1px solid #dbe5dc;border-radius:14px;padding:14px;font-size:.82rem;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+#ck button{padding:9px 16px;font-size:.9rem;margin:10px 8px 0 0}#ck .no{background:#e6efe6;color:#17231b}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="marca">Você. Inova</div>
+<h1>Workshop Mapa da Vida, gratuito</h1>
+<p>Um momento para olhar onde você está, o que importa agora e qual é o seu próximo passo.</p>
+<ul><li>Acesso gratuito</li><li>No seu ritmo, pelo celular ou computador</li><li>Cadastro em menos de um minuto</li></ul>
+<form id="f" novalidate>
+<input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+<input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+<input type="tel" name="fone" placeholder="WhatsApp com DDD" autocomplete="tel">
+<label><input type="checkbox" name="dados" required><span>Concordo que a Você Inova use meus dados para enviar o acesso. Veja a <a href="https://plataforma.voceinova.com/pagina/politica-de-privacidade">Política de Privacidade</a>.</span></label>
+<label><input type="checkbox" name="news"><span>Aceito receber comunicações da Você Inova por e-mail e WhatsApp (dicas, conteúdos e ofertas). Posso cancelar quando quiser.</span></label>
+<input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Quero meu acesso gratuito</button>
+<div class="msg" id="m" role="status"></div>
+</form>
+<a class="zap" href="https://wa.me/5579998388176?text=%5Bsite%3Amapa-da-vida%5D%20Quero%20o%20Workshop%20Mapa%20da%20Vida">Prefiro falar pelo WhatsApp</a>
+</main>
+<div id="ck" hidden>Usamos cookies de medição e de anúncios para entender o uso da página. Você pode recusar.<br><button type="button" id="sim">Aceitar</button><button type="button" id="nao" class="no">Recusar</button></div>
+<script>
+(function(){
+var K='vi_consent',on=false;
+function medir(){if(on)return;on=true;
+var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-1RJJ8PPX0N';document.head.appendChild(g);
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-1RJJ8PPX0N');
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','962467539137239');fbq('track','PageView')}
+var c=null;try{c=localStorage.getItem(K)}catch(x){}
+var box=document.getElementById('ck');
+if(c==='sim')medir();else if(c!=='nao')box.hidden=false;
+function escolher(v){try{localStorage.setItem(K,v)}catch(x){}box.hidden=true;if(v==='sim')medir()}
+document.getElementById('sim').onclick=function(){escolher('sim')};
+document.getElementById('nao').onclick=function(){escolher('nao')};
+var f=document.getElementById('f'),m=document.getElementById('m');
+f.addEventListener('submit',function(e){e.preventDefault();
+var n=f.nome.value.trim(),em=f.email.value.trim(),ok=f.news.checked;
+if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='Informe seu nome e um e-mail válido.';return}
+if(!f.dados.checked){m.textContent='Marque a autorização para continuar.';return}
+var b=f.querySelector('button');b.disabled=true;m.textContent='Enviando…';
+var q=new URLSearchParams(location.search),d={name:n,email:em,phone:f.fone.value.trim(),consent:ok,consent_text:ok?f.news.parentNode.textContent.trim():'',consent_at:new Date().toISOString(),origin:'Landing Mapa da Vida',referrer:document.referrer,website:f.website.value};
+['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function(k){d[k]=q.get(k)||''});
+fetch('https://eeelycrgbdqlvkqebngj.supabase.co/functions/v1/lead-capture',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+.then(function(r){if(!r.ok)throw 0;f.reset();m.textContent='Cadastro feito! Confira seu e-mail (e o spam) para acessar.';if(window.fbq)fbq('track','CompleteRegistration');if(window.gtag)gtag('event','sign_up')})
+.catch(function(){m.textContent='Não foi possível enviar agora. Fale com a gente pelo WhatsApp (79) 99838-8176.'})
+.then(function(){b.disabled=false})});
+})();
+</script>
+</body>
+</html>
